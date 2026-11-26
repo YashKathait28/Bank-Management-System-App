@@ -42,10 +42,10 @@ if choice == "Create Account":
             st.success("Account created successfully!")
             save_accounts(accounts)
 elif choice == "Deposit Money":
-    st.header("Deposit Money", type="primary")
+    st.header("Deposit Money")
     account_number = st.number_input("Enter your account number:", min_value = 1)
     deposit_amount = st.number_input("Enter your deposit amount:", min_value = 100)
-    if st.button("Deposit Money"):
+    if st.button("Deposit Money", type="primary"):
         if not account_number in accounts:
             st.error("Account not found")
         else:
@@ -54,10 +54,10 @@ elif choice == "Deposit Money":
             st.success("Money deposit successfully!")
             save_accounts(accounts)
 elif choice == "Withdraw Money":
-    st.header("Withdraw Money", type="primary")
+    st.header("Withdraw Money")
     account_number = st.number_input("Enter your account number:", min_value = 1)
     withdrawal_amount = st.number_input("Enter your withdrawal amount:", min_value = 100)
-    if st.button("Withdraw Money"):
+    if st.button("Withdraw Money",type="primary"):
         if not account_number in accounts:
             st.error("Account not found")
         else:
@@ -69,18 +69,18 @@ elif choice == "Withdraw Money":
                 st.success("Money withdrawal successfully!")
                 save_accounts(accounts)   
 elif choice == "Check Balance":
-    st.header("Check Balance", type="primary")
+    st.header("Check Balance")
     account_number = st.number_input("Enter your account number:", min_value = 1)
-    if st.button("Check Balance"):
+    if st.button("Check Balance", type="primary"):
         if not account_number in accounts:
             st.error("Account not found")
         else:
             account = accounts[account_number]
             st.write("Balance Available:", account.balance)
 elif choice == "Account Details":
-    st.header("Account Details", type="primary")
+    st.header("Account Details")
     account_number = st.number_input("Enter your account number:", min_value = 1)
-    if st.button("Account Details"):
+    if st.button("Account Details", type="primary"):
         if not account_number in accounts:
             st.error("Account not found")
         else:
@@ -89,9 +89,9 @@ elif choice == "Account Details":
             st.write("Account Number:", account.account_number)
             st.write("Balance Available:", account.balance)
 elif choice == "Transaction History":
-    st.header("Transaction History", type="primary")
+    st.header("Transaction History")
     account_number = st.number_input("Enter your account number:", min_value = 1)
-    if st.button("Transaction History"):
+    if st.button("Transaction History", type="primary"):
         if not account_number in accounts:
             st.error("Account not found")
         else:
