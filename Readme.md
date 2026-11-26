@@ -100,7 +100,7 @@ http://localhost:8501
 
 ## Live Demo
 
-Live deployment.
+Live deployment link - https://bank-management-system-app-drylp7sg5ruk4ehayscqgc.streamlit.app/
 
 ## Note
 
