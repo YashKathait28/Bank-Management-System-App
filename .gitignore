@@ -1,3 +1,5 @@
 .venv/
 accounts.json
 __pycache__/
+text.txt
+bank.db
